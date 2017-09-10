@@ -4,7 +4,7 @@ Nmail uses PostgreSQL as the DBMS. In this page, you will learn how to setup the
 - [[Bonus] How to create an user in PostgreSQL](#bonus-how-to-create-an-user-in-postgresql)
 - [Database structure](#database-structure)
 - [Creating the database](#creating-the-database)
-- [Creating the `settings` file](#creating-the-settings-file)
+- [Creating the `settings` file](#editing-the-settings-file)
 - [Testing the database module with PyTest](#testing-the-database-module-with-pytest)
 
 ### Installing PostgreSQL
@@ -42,11 +42,27 @@ Do not forget to replace `<YOUR_DB_USERNAME>` and  `<YOUR_DB_PASSWORD>` by your 
 ![EERM diagram.png](https://github.com/allexlima/nmail-server/blob/master/aux/db/EERM%20diagram.png?raw=true)
 
 ### Creating the database
-By default I recommend that you create the database using `n_mail` as the name. To do it just run `createdb n_mail`, in your terminal. Then we will import the tables, you just must run:
-
+By default I recommend that you create the database using `n_mail` as the name. To do it just run:
 ```sh
+createdb n_mail
+```
+Now we will import the database tables. Considering that you are in root of [nmail-server](https://github.com/allexlima/nmail-server) repository, execute:
+```sh
+psql -U <YOUR_DB_USERNAME> -d n_mail -f aux/db/schema.sql
+```
+To check that everything is ok, you can access PostgreSQL CLI running `psql -d n_mail` and type `\d` to list all database tables. It should show something like this:
 
 ```
+                 List of relations
+ Schema |         Name          |   Type   | Owner 
+--------+-----------------------+----------+-------------------
+ public | n_contacts            | table    | <YOUR_DB_USERNAME>
+ public | n_messages            | table    | <YOUR_DB_USERNAME>
+ public | n_messages_msg_id_seq | sequence | <YOUR_DB_USERNAME>
+ public | n_users               | table    | <YOUR_DB_USERNAME>
+ public | n_users_user_id_seq   | sequence | <YOUR_DB_USERNAME>
+(5 rows)
+```
 
-### Creating the `settings` file
+### Editing the `settings` file
 ### Testing the database module with PyTest
