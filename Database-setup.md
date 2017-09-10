@@ -2,9 +2,8 @@ Nmail uses PostgreSQL as the DBMS. In this page, you will learn how to setup the
 #### Index
 - [Installing PostgreSQL](#installing-postgresql)
 - [[Bonus] How to create an user in PostgreSQL](#bonus-how-to-create-an-user-in-postgresql)
-- [Creating the database](#creating-the-database)
 - [Database structure](#database-structure)
-- [Importing the tables](#importing-the-tables)
+- [Creating the database](#creating-the-database)
 - [Creating the `settings` file](#creating-the-settings-file)
 - [Testing the database module with PyTest](#testing-the-database-module-with-pytest)
 
@@ -37,11 +36,17 @@ Or
 CREATE USER <YOUR_DB_USERNAME> WITH PASSWORD '<YOUR_DB_PASSWORD>';
 GRANT ALL PRIVILEGES ON DATABASE "n_mail" to <YOUR_DB_USERNAME>;
 ```
-Do not forget to replace `<YOUR_DB_USERNAME>` and  `<YOUR_DB_PASSWORD>` to your username and password, respectively. To delete an user, you can run in `dropuser <YOUR_DB_USERNAME>`.
+Do not forget to replace `<YOUR_DB_USERNAME>` and  `<YOUR_DB_PASSWORD>` by your username and password, respectively. To delete an user, you can run in `dropuser <YOUR_DB_USERNAME>`.
 
-### Creating the database
 ### Database structure
 ![EERM diagram.png](https://github.com/allexlima/nmail-server/blob/master/aux/db/EERM%20diagram.png?raw=true)
-### Importing the tables
+
+### Creating the database
+By default I recommend that you create the database using `n_mail` as the name. To do it just run `createdb n_mail`, in your terminal. Then we will import the tables, you just must run:
+
+```sh
+
+```
+
 ### Creating the `settings` file
 ### Testing the database module with PyTest
