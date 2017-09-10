@@ -1,6 +1,13 @@
- _ __  _ __ ___   __ _(_) |  ___  ___ _ ____   _____ _ __ 
-| '_ \| '_ ` _ \ / _` | | | / __|/ _ \ '__\ \ / / _ \ '__|
-| | | | | | | | | (_| | | | \__ \  __/ |   \ V /  __/ |   
-|_| |_|_| |_| |_|\__,_|_|_| |___/\___|_|    \_/ \___|_|   
+ _ __  _ __ ___   __ _(_) |  ___  ___ _ ____   _____ _ __  __      _(_) | _(_)
+| '_ \| '_ ` _ \ / _` | | | / __|/ _ \ '__\ \ / / _ \ '__| \ \ /\ / / | |/ / |
+| | | | | | | | | (_| | | | \__ \  __/ |   \ V /  __/ |     \ V  V /| |   <| |
+|_| |_|_| |_| |_|\__,_|_|_| |___/\___|_|    \_/ \___|_|      \_/\_/ |_|_|\_\_|
 
----
+## Welcome to nmail-server
+
+NMail is nano messenger application written in Python (_webserver_) and using PostgreSQL. And before you ask: it's a **toy project** :bowtie:
+
+#### Requirements [not pip-installable]
+
+-  **Python 3.6** - Download Python interpreter [here](https://www.python.org/).
+-  **PostgreSQL** - Download postgresql [here](https://www.postgresql.org/).
