@@ -27,6 +27,9 @@ pg_ctl -D /usr/local/var/postgres start && brew services start postgresql
 ```
 
 ### [Bonus] How to create an user in PostgreSQL
+The default user in postgresql is `postgres` with a blank password. You can use this user in your local instances. However, to improve the database security is important use an user with a password. It is not so hard.
+
+
 ### Creating the database
 ### Database structure
 ![EERM diagram.png](https://github.com/allexlima/nmail-server/blob/master/aux/db/EERM%20diagram.png?raw=true)
