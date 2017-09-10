@@ -65,4 +65,18 @@ To check that everything is ok, you can access PostgreSQL CLI running `psql -d n
 ```
 
 ### Editing the `settings` file
+The file `nmail/database/settings.cfg` keeps the database connection information. You should edit this file before to run for the first time the `nmail-server` application. To do that, just open the file with your favorite text editor and update the fields. The file should be like this:
+
+```ini
+[Database]
+DB_USER = <YOUR_DB_USERNAME>
+DB_PASSWORD = <YOUR_DB_PASSWORD>
+DB_NAME = n_mail
+DB_HOST = localhost
+DB_PORT = 5432
+```
+
 ### Testing the database module with PyTest
+```
+comming soon :)
+```
