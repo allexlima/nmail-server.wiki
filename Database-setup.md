@@ -9,9 +9,23 @@ Nmail uses PostgreSQL as the DBMS. In this page, you will learn how to setup the
 - [Testing the database module with PyTest]()
 
 ### Installing PostgreSQL
-##### For Arch Linux users
-##### For Debian-like users
-##### For MacOS users
+- For Debian users: `apt-get install postgresql`
+- For ArchLinux users: `pacman -S postgresql`
+- For MacOS users: `brew install postgresql`
+- You also can access the official [download page](https://www.postgresql.org/download/) and select an equivalent version with your operating system.
+
+After you successfully install postrgresql, you must `start` the service. 
+- Linux-like users can run
+```sh
+systemctl start postgresql
+# or
+systemctl start postgresql.service
+```
+- And MacOS users
+```sh
+pg_ctl -D /usr/local/var/postgres start && brew services start postgresql
+```
+
 ### [Bonus] How to create an user in PostgreSQL
 ### Creating the database
 ### Database structure
