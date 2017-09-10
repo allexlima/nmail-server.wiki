@@ -1,4 +1,4 @@
-Nmail uses PostgreSQL as the DBMS. In this page, you will learn how to setup the `nmail` database and the necessary tables. **Important:** this tutorial will consider you using an Unix-like operating system. If you are using a Windows OS the steps may be different.
+Nmail uses PostgreSQL as the DBMS. In this page, you will learn how to setup the `nmail` database and the necessary tables. This (and all the others) tutorial will consider you using an Unix-like operating system. If you are using a Windows OS the steps may be different.
 ### Installing PostgreSQL
 
 ### Creating database
