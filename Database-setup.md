@@ -9,6 +9,9 @@ Nmail uses PostgreSQL as the DBMS. In this page, you will learn how to setup the
 - [Testing the database module with PyTest]()
 
 ### Installing PostgreSQL
+##### For Arch Linux users
+##### For Debian-like users
+##### For MacOS users
 ### [Bonus] How to create an user in PostgreSQL
 ### Creating the database
 ### Database structure
