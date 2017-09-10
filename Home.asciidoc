@@ -9,10 +9,10 @@ NMail is nano messenger application written in Python (_webserver_) and using Po
 
 #### Requirements [not pip-installable]
 
--  **Python 3.6** - Download Python interpreter [here](https://www.python.org/).
--  **PostgreSQL** - Download postgresql [here](https://www.postgresql.org/).
+-  **Python 3.6** - Download Python interpreter https://www.python.org/[here].
+-  **PostgreSQL** - Download postgresql https://www.postgresql.org/[here].
 
 ### Wiki index
 
-- [Database setup](https://github.com/allexlima/nmail-server/wiki/Database-setup)
-- [Installing nmail-server](#)
+- https://github.com/allexlima/nmail-server/wiki/Database-setup[Database setup]
+- #[Installing nmail-server]
