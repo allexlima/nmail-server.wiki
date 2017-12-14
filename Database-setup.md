@@ -1,9 +1,9 @@
 Nmail uses PostgreSQL as the DBMS. In this page, you will learn how to setup the `n_mail` database and the necessary tables. This tutorial (and all the others)  will consider that you are using an Unix-like operating system. On the other hand, if you are using a Windows OS the steps may be different.
 #### Index
 - [Installing PostgreSQL](#installing-postgresql)
-- [[Bonus] How to create an user in PostgreSQL](#bonus-how-to-create-an-user-in-postgresql)
 - [Database structure](#database-structure)
 - [Creating the database](#creating-the-database)
+- [[Bonus] How to create an user in PostgreSQL](#bonus-how-to-create-an-user-in-postgresql)
 - [Editing the `settings` file](#editing-the-settings-file)
 - [Testing the database module with PyTest](#testing-the-database-module-with-pytest)
 
