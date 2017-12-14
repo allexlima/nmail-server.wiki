@@ -24,20 +24,6 @@ systemctl start postgresql.service
 ```sh
 pg_ctl -D /usr/local/var/postgres start && brew services start postgresql
 ```
-
-### [Bonus] How to create an user in PostgreSQL
-The default user in postgresql is `postgres` with a blank password. You can use this user in your local instances. However, to improve the database security is important use an user with a password. It is not so hard and there are two ways to do it. You can:
-
-- In terminal, just run `createuser -P --interactive` and an assistant will lead you.
-
-Or
-- Execute `psql -U postgres` in terminal to access PostgreSQL CLI, then type:
-```sql
-CREATE USER <YOUR_DB_USERNAME> WITH PASSWORD '<YOUR_DB_PASSWORD>';
-GRANT ALL PRIVILEGES ON DATABASE "n_mail" to <YOUR_DB_USERNAME>;
-```
-Do not forget to replace `<YOUR_DB_USERNAME>` and  `<YOUR_DB_PASSWORD>` by your username and password, respectively. To delete an user, you can run in `dropuser <YOUR_DB_USERNAME>`.
-
 ### Database structure
 ![EERM diagram.png](https://github.com/allexlima/nmail-server/blob/master/aux/db/EERM%20diagram.png?raw=true)
 
@@ -63,6 +49,18 @@ To check that everything is ok, you can access PostgreSQL CLI running `psql -d n
  public | n_users_user_id_seq   | sequence | <YOUR_DB_USERNAME>
 (5 rows)
 ```
+### [Bonus] How to create an user in PostgreSQL
+The default user in postgresql is `postgres` with a blank password. You can use this user in your local instances. However, to improve the database security is important use an user with a password. It is not so hard and there are two ways to do it. You can:
+
+- In terminal, just run `createuser -P --interactive` and an assistant will lead you.
+
+Or
+- Execute `psql -U postgres` in terminal to access PostgreSQL CLI, then type:
+```sql
+CREATE USER <YOUR_DB_USERNAME> WITH PASSWORD '<YOUR_DB_PASSWORD>';
+GRANT ALL PRIVILEGES ON DATABASE "n_mail" to <YOUR_DB_USERNAME>;
+```
+Do not forget to replace `<YOUR_DB_USERNAME>` and  `<YOUR_DB_PASSWORD>` by your username and password, respectively. To delete an user, you can run in `dropuser <YOUR_DB_USERNAME>`.
 
 ### Editing the `settings` file
 The file `nmail/database/settings.cfg` keeps the database connection information. You should edit this file before to run for the first time the `nmail-server` application. To do that, just open the file with your favorite text editor and update the fields. The file should be like this:
